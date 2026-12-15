@@ -10,3 +10,6 @@ GCSE Edexcel Business (1BS0) revision site. `index.html` is the hub; it lists ev
 1. Put the page in its own folder, e.g. `paper1/02-<topic-name>/index.html`, with a link back to the hub (`../../`).
 2. Add a cover image to `covers/`.
 3. Add an entry to `lessons.json` (and to the `fallback` list near the bottom of `index.html`, which is used when the page is opened as a local file). Use `"section": "paper1"`, `"paper2"` or `"quiz"`.
+
+## Past papers
+`past-papers/` holds the Edexcel GCSE Business specification and every Paper 1 question paper (QU), mark scheme (MS) and examiner report (ER), named `1BS0_01_<MMYY>_<type>.pdf`. To add a paper, copy its three PDFs in and add a row to the table in `past-papers/index.html`.

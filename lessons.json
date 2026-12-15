@@ -10,7 +10,28 @@
     "description": "50 past paper questions with case studies and pictures. Write your answer, reveal the mark scheme and mark yourself.",
     "image": "covers/paper1-01-cover.jpg",
     "imageAlt": "A pizza food truck serving customers on a city street",
-    "skills": ["1.1 Enterprise and entrepreneurship", "1.2 Spotting a business opportunity", "169 marks"]
+    "skills": [
+      "1.1 Enterprise and entrepreneurship",
+      "1.2 Spotting a business opportunity",
+      "169 marks"
+    ]
+  },
+  {
+    "id": "PP",
+    "title": "Past papers and specification",
+    "topic": "Paper 1 · 2019–2025",
+    "exam": "Question papers, mark schemes, examiner reports",
+    "section": "resources",
+    "url": "past-papers/",
+    "status": "available",
+    "description": "All seven Paper 1 past papers with their mark schemes and examiner reports, plus the Edexcel GCSE Business specification.",
+    "image": "covers/past-papers-cover.svg",
+    "imageAlt": "Stack of exam papers",
+    "skills": [
+      "7 papers",
+      "21 PDFs",
+      "Specification"
+    ]
   },
   {
     "id": "Q1",
@@ -23,6 +44,10 @@
     "description": "Quick multiple-choice practice across Theme 1, with automatic scoring and shuffled questions.",
     "image": "covers/theme1-quiz-cover.jpg",
     "imageAlt": "Customised trainers",
-    "skills": ["Multiple choice", "Auto-marked", "Theme 1"]
+    "skills": [
+      "Multiple choice",
+      "Auto-marked",
+      "Theme 1"
+    ]
   }
 ]

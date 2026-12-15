@@ -1,0 +1,28 @@
+[
+  {
+    "id": "01",
+    "title": "Enterprise and spotting a business opportunity",
+    "topic": "Topics 1.1 and 1.2",
+    "exam": "Past papers 2019–2025",
+    "section": "paper1",
+    "url": "paper1/01-enterprise-opportunity/",
+    "status": "available",
+    "description": "50 past paper questions with case studies and pictures. Write your answer, reveal the mark scheme and mark yourself.",
+    "image": "covers/paper1-01-cover.jpg",
+    "imageAlt": "A pizza food truck serving customers on a city street",
+    "skills": ["1.1 Enterprise and entrepreneurship", "1.2 Spotting a business opportunity", "169 marks"]
+  },
+  {
+    "id": "Q1",
+    "title": "Theme 1 repeatable quiz",
+    "topic": "Topics 1.1–1.5",
+    "exam": "Multiple choice",
+    "section": "quiz",
+    "url": "quizzes/theme1-mcq/",
+    "status": "available",
+    "description": "Quick multiple-choice practice across Theme 1, with automatic scoring and shuffled questions.",
+    "image": "covers/theme1-quiz-cover.jpg",
+    "imageAlt": "Customised trainers",
+    "skills": ["Multiple choice", "Auto-marked", "Theme 1"]
+  }
+]

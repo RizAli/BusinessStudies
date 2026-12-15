@@ -1,10 +1,12 @@
-What students can do
-- Practise all 20 questions or select an individual topic (1.1–1.5).
-- See the exam year and question number alongside each question.
-- Answer single-choice and select-two multiple-choice questions.
-- Receive an automatic score and percentage after submitting.
-- See the correct answers and explanations.
-- Click Try again as many times as they want.
-- Shuffle the question order for each attempt.
+# Business Studies Revision Hub
 
-The questions are paraphrased from the previously compiled past-paper index, with newly written answer options for practice.
+GCSE Edexcel Business (1BS0) revision site. `index.html` is the hub; it lists every lesson from `lessons.json`.
+
+## Lessons
+- **Lesson 01 – Enterprise and spotting a business opportunity** (`paper1/01-enterprise-opportunity/`): 50 Paper 1 past paper questions on Topics 1.1 and 1.2 (2019–2025) with case studies, exam pictures and mark schemes. Students type an answer, reveal the mark scheme and award their own marks; progress is saved in the browser.
+- **Theme 1 repeatable quiz** (`quizzes/theme1-mcq/`): 20 multiple-choice questions across Topics 1.1–1.5 with automatic scoring and shuffled order.
+
+## Adding a new lesson
+1. Put the page in its own folder, e.g. `paper1/02-<topic-name>/index.html`, with a link back to the hub (`../../`).
+2. Add a cover image to `covers/`.
+3. Add an entry to `lessons.json` (and to the `fallback` list near the bottom of `index.html`, which is used when the page is opened as a local file). Use `"section": "paper1"`, `"paper2"` or `"quiz"`.

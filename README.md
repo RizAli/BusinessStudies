@@ -5,6 +5,7 @@ GCSE Edexcel Business (1BS0) revision site. `index.html` is the hub; it lists ev
 ## Lessons
 - **Lesson 01 – Enterprise and spotting a business opportunity** (`paper1/01-enterprise-opportunity/`): 50 Paper 1 past paper questions on Topics 1.1 and 1.2 (2019–2025) with case studies, exam pictures and mark schemes. Students type an answer, reveal the mark scheme and award their own marks; progress is saved in the browser.
 - **Theme 1 repeatable quiz** (`quizzes/theme1-mcq/`): 20 multiple-choice questions across Topics 1.1–1.5 with automatic scoring and shuffled order.
+- **Key Terms Challenge** (`quizzes/key-terms-1-1-to-1-3/`): flashcards, a repeating quiz and every question from the 1.1, 1.2 and 1.3 revision worksheets. All the terms, questions and answers are in `data.js`; the page itself is `index.html`.
 
 ## Adding a new lesson
 1. Put the page in its own folder, e.g. `paper1/02-<topic-name>/index.html`, with a link back to the hub (`../../`).

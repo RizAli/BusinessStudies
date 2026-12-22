@@ -37,6 +37,7 @@ main.wrap{padding-block:24px 60px}h2{font-size:24px;margin:0 0 6px}.sub{color:va
 .mk{font-size:14px;font-weight:600}.mk.g{color:var(--ok)}.mk.b{color:var(--bad)}
 .cloze p{line-height:2.6;margin:0 0 8px}.cloze select{min-height:36px;width:auto;max-width:180px;padding:0 4px}
 .scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:560px;font-variant-numeric:tabular-nums}th,td{border:1px solid var(--line);padding:6px 8px;text-align:right}th:first-child{text-align:left}thead th{background:var(--pale)}td input{width:96px;text-align:right}
+.src,.ctx{white-space:pre-line;margin:0 0 12px;padding:10px 12px;background:var(--pale);border-left:4px solid var(--co)}.ctx{background:#fff;border-left-color:var(--line);margin-bottom:18px}.src b,.ctx b{display:block;font-size:13px;color:var(--mut)}
 .note{font-size:14px;color:var(--mut);margin:12px 0 0}ul.miss{padding-left:20px}ul.miss li{margin-bottom:8px}
 td .mk{white-space:nowrap}td input{width:84px}
 @media(max-width:560px){nav .wrap{gap:6px}nav button{padding:8px 9px;font-size:14px}nav label{font-size:0;gap:0}nav select{padding:0 4px;width:58px;font-size:14px}.score .num{font-size:20px}.score div{padding:8px}}
@@ -157,10 +158,10 @@ function activity(i){
     h+=`<div class="row">${s.checked&&all?'':'<button class="pri" data-act="check">Check answers</button>'}${s.checked&&!all&&!s.shown?'<button data-act="reveal">Show the right answers</button>':''}${s.checked?'<button data-act="clear">Start again</button>':''}</div>`;
     if(s.checked)st=`${right} / ${g.length} correct`;
   }
-  return `<section class="box" id="${i.id}"><div class="top"><span role="status">${st||'Not marked yet'}</span>${extra(i)}</div><div class="bd"><h3 style="margin:0 0 10px;font-size:20px">${esc(i.t)}</h3>${i.intro?`<p class="sub">${esc(i.intro)}</p>`:''}${h}${i.note?`<p class="note">${esc(i.note)}</p>`:''}</div></section>`;
+  return `<section class="box" id="${i.id}"><div class="top"><span role="status">${st||'Not marked yet'}</span>${extra(i)}</div><div class="bd"><h3 style="margin:0 0 10px;font-size:20px">${esc(i.t)}</h3>${i.src?`<div class="src"><b>From the worksheet</b>${esc(i.src)}</div>`:''}${i.ctx?`<div class="ctx"><b>${i.src?'Helpful context':'What to do'}</b>${esc(i.ctx)}</div>`:''}${h}${i.note?`<p class="note">${esc(i.note)}</p>`:''}</div></section>`;
 }
 const items=Object.values(SHEETS).flatMap(s=>s.items);
-function drawSheets(){main.innerHTML=`<h2>Answer the worksheets</h2><p class="sub">Every question from the three worksheets. Write your own answer first, then compare. Questions marked optional are not in the Edexcel specification, so do them last. Your answers save on this device.</p>`+Object.entries(SHEETS).filter(([w])=>S.topic==='all'||w===S.topic).map(([w,s])=>`<h2 style="margin:28px 0 12px">Worksheet ${w}: ${esc(s.name)}</h2>${s.items.map(activity).join('')}`).join('')}
+function drawSheets(){main.innerHTML=`<h2>Answer the worksheets</h2><p class="sub">Every question from the three worksheets, so you do not need the paper copy. Write your own answer first, then compare. Questions marked optional are not in the Edexcel specification, so do them last. Your answers save on this device.</p>`+Object.entries(SHEETS).filter(([w])=>S.topic==='all'||w===S.topic).map(([w,s])=>`<h2 style="margin:28px 0 12px">Worksheet ${w}: ${esc(s.name)}</h2>${s.items.map(activity).join('')}`).join('')}
 function redraw(i,sel){document.getElementById(i.id).outerHTML=activity(i);save();const b=document.getElementById(i.id).querySelector(sel||'.bd button');b&&b.focus({preventScroll:true})}
 
 /* ---------- Events ---------- */

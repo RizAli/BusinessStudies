@@ -35,7 +35,7 @@
   },
   {
     "id": "Q2",
-    "title": "Key Terms Challenge",
+    "title": "Key Terms Challenge: activities",
     "topic": "Topics 1.1–1.3",
     "exam": "Flashcards, quiz and worksheet questions",
     "section": "quiz",
@@ -43,12 +43,14 @@
     "status": "available",
     "description": "Memorise 60 key terms with flashcards and a quiz that repeats what you get wrong. Matched to the Edexcel specification, with every question from the 1.1, 1.2 and 1.3 worksheets.",
     "image": "covers/key-terms-cover.svg",
-    "imageAlt": "A stack of flashcards with the word franchise on top",
+    "imageAlt": "The Key Terms Challenge flashcards with an orange Activities label",
     "skills": [
       "60 key terms",
       "Auto-marked quiz",
       "3 printable worksheets"
-    ]
+    ],
+    "action": "Start the activities →",
+    "label": "ACTIVITIES"
   },
   {
     "id": "Q1",

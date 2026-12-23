@@ -18,6 +18,6 @@ GCSE Edexcel Business (1BS0) revision site. `index.html` is the hub; it lists ev
 ## Worksheet answers
 `worksheet-answers/` holds completed copies of the 1.1, 1.2 and 1.3 worksheets for students to check their work. The blank copies are in `quizzes/key-terms-1-1-to-1-3/worksheets/`.
 
-Its card uses `"section": "answers"`, which the hub always shows last. Give an answers card the same title, colours and cover as its question card, with "answers" added (for example "Key Terms Challenge" and "Key Terms Challenge: answers").
+Its card uses `"section": "answers"`, which the hub always shows last. Give an answers card the same title, colours and cover as its question card, with an "Activities" badge on one and "Answers" on the other (for example "Key Terms Challenge: activities" and "Key Terms Challenge: answers").
 
-A card in `lessons.json` can set `"action"` to change its button text.
+A card in `lessons.json` can set `"action"` to change its button text and `"label"` to change the small heading above its title.

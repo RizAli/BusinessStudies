@@ -14,3 +14,8 @@ GCSE Edexcel Business (1BS0) revision site. `index.html` is the hub; it lists ev
 
 ## Past papers
 `past-papers/` holds the Edexcel GCSE Business specification and every Paper 1 question paper (QU), mark scheme (MS) and examiner report (ER), named `1BS0_01_<MMYY>_<type>.pdf`. To add a paper, copy its three PDFs in and add a row to the table in `past-papers/index.html`.
+
+## Worksheet answers
+`worksheet-answers/` holds completed copies of the 1.1, 1.2 and 1.3 worksheets for students to check their work. The blank copies are in `quizzes/key-terms-1-1-to-1-3/worksheets/`.
+
+A card in `lessons.json` can set `"action"` to change its button text.

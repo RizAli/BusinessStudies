@@ -34,6 +34,23 @@
     ]
   },
   {
+    "id": "WA",
+    "title": "Worksheet answers",
+    "topic": "Topics 1.1–1.3",
+    "exam": "Completed worksheets to check your work",
+    "section": "resources",
+    "url": "worksheet-answers/",
+    "status": "available",
+    "action": "See the answers →",
+    "description": "Finished your revision worksheet? Check it against a completed copy of worksheets 1.1, 1.2 and 1.3, with the answers in blue.",
+    "image": "covers/worksheet-answers-cover.svg",
+    "imageAlt": "A worksheet with three ticks",
+    "skills": [
+      "3 worksheets",
+      "PDF answers"
+    ]
+  },
+  {
     "id": "Q2",
     "title": "Key Terms Challenge",
     "topic": "Topics 1.1–1.3",

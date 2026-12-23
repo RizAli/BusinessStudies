@@ -198,7 +198,7 @@ const SHEETS = {
 ['The impact on total costs of this is…','that they rise, because total costs = fixed costs + variable costs.'],
 ['As a result of this profits will…','fall, if prices and sales stay the same.'],
 ['As a consequence of this…','the entrepreneur may have to raise prices, which could lose customers, or cut other costs to survive.']]},
-{id:'s3g',k:'table',t:'Cash flow table: work out the missing figures',src:'Calculate the missing figures in the table.',ctx:'Fill in the five empty boxes.\nNet cash flow = receipts − payments\nClosing balance = opening balance + net cash flow\nOpening balance = last month’s closing balance',note:'If you have the paper copy, two figures on it are misprinted: November’s net cash flow should be −5,700 and December’s closing balance should be −1,300.',
+{id:'s3g',k:'table',t:'Cash flow table: work out the missing figures',src:'Calculate the missing figures in the table.',ctx:'Fill in the five empty boxes.\nNet cash flow = receipts − payments\nClosing balance = opening balance + net cash flow\nOpening balance = last month’s closing balance',note:'If your paper copy is an older one, two figures on it are misprinted: November’s net cash flow should be −5,700 and December’s closing balance should be −1,300.',
 head:['(£)','Sept','Oct','Nov','Dec'],rows:[
 ['Total receipts',14000,15000,8500,19500],['Machinery/equipment',9000,0,0,0],['Wages',5000,5000,10000,10000],['Heating & lighting',0,1000,0,0],['Other costs',2200,2200,2200,2200],['Materials',2000,2000,2000,0],['Insurance',0,3500,0,0],
 ['Total payments',18200,[13700],14200,12200],['Net cash flow',[-4200],1300,-5700,[7300]],['Opening balance',0,-4200,-2900,[-8600]],['Closing balance',-4200,-2900,[-8600],-1300]]},

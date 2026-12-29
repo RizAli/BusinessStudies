@@ -3,7 +3,11 @@
    Computers keep the normal behaviour (PDF in a new tab).
    Any same-site <a href="….pdf"> without a download attribute is picked up automatically. */
 (() => {
-  const touch = matchMedia('(hover: none) and (pointer: coarse)').matches;
+  // Some Samsung phones report a mouse, so hover/pointer queries alone miss them.
+  const ua = navigator.userAgent;
+  const touch = /Android|iPhone|iPad|iPod|Mobile/i.test(ua) ||
+    (navigator.maxTouchPoints > 0 && !/Windows|CrOS/.test(ua)) ||
+    matchMedia('(hover: none) and (pointer: coarse)').matches;
   if (!touch || !window.HTMLDialogElement || !window.IntersectionObserver) return;
   const base = new URL('.', document.currentScript.src).href;
   const ZOOMS = [1, 1.5, 2, 3];
@@ -61,7 +65,13 @@
     const pdfjs = await loadLib();
     if (view !== v) return;
     v.task = pdfjs.getDocument({ url, disableAutoFetch: true, disableStream: true, standardFontDataUrl: base + 'standard_fonts/' });
-    const doc = await v.task.promise;
+    const doc = await v.task.promise.catch(async () => {
+      // Loading in pieces failed: fetch the whole file instead.
+      const res = await fetch(url);
+      if (!res.ok) throw Error(res.status);
+      v.task = pdfjs.getDocument({ data: await res.arrayBuffer(), standardFontDataUrl: base + 'standard_fonts/' });
+      return v.task.promise;
+    });
     const first = (await doc.getPage(1)).getViewport({ scale: 1 });
     if (view !== v) return;
     v.d.querySelector('.pdfv-msg').hidden = true;
